@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="rakesh.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <img src="D:\projects\port\port\images\profile.png" alt="Profile Photo">
+    <h1>Hi, I'm <span>Thulla Rakesh</span></h1>
+    <p>Full Stack Developer | AI & ML Enthusiast | Web Designer</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <img src="D:\projects\port\port\images\about.png" alt="About Image">
+      <div class="about-content">
+        <p>
+          I'm a passionate Computer Science student specializing in AI & ML. 
+          I love building intelligent applications and modern websites that make a difference.
+        </p>
+        <p>
+          <strong>Education:</strong> BTech in Computer Science and Machine Learning (2022–2026)
+        </p>
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <!-- ===== SKILLS ===== -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-list">
+
+    <div class="skill-item">
+      <img src="images/python.png" alt="Python Logo">
+      <p>Python</p>
+    </div>
+
+    <div class="skill-item">
+      <img src="images/javascript.png" alt="JavaScript Logo">
+      <p>JavaScript</p>
+    </div>
+
+    <div class="skill-item">
+      <img src="images/react.png" alt="React Logo">
+      <p>React</p>
+    </div>
+
+    <div class="skill-item">
+      <img src="images/node.png" alt="Node.js Logo">
+      <p>Node.js</p>
+    </div>
+
+    <div class="skill-item">
+      <img src="images/flask.png" alt="Flask Logo">
+      <p>Flask</p>
+    </div>
+
+    <div class="skill-item">
+      <img src="images/mongodb.png" alt="MongoDB Logo">
+      <p>MongoDB</p>
+    </div>
+
+    <div class="skill-item">
+      <img src="images/git.png" alt="Git Logo">
+      <p>Git & GitHub</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Eatopia</h3>
+        <p>A nutrition-tracking web app that analyzes food images using Gemini AI and stores data in MongoDB.</p>
+        <p><strong>Tech:</strong> React, Node.js, Gemini API, RCCN, MongoDB</p>
+        <a href="https://eatopia-rosy.vercel.app/" class="btn">View Demo</a>
+        <a href="https://github.com/rakeshthulla/Eatopia" class="btn">GitHub</a>
+      </div>
+
+      <div class="project">
+        <h3>Jewelry-Design-Pattern-Generation</h3>
+        <p>A  Jewelry-Design-Pattern-Generation features built with GAN and react.</p>
+        <p><strong>Tech:</strong> React, Node.js, GAN , MongoDB</p>
+        <a href="https://jewelry-pattern-generation.vercel.app/" class="btn">View Demo</a>
+        <a href="https://github.com/rakeshthulla/Jewelry-Design-Pattern-Generation" class="btn">GitHub</a>
+      </div>
+      <div class="project">
+        <h3>CURA-AI</h3>
+        <p>An intelligent RAG-based medical chatbot that provides accurate, verified, and user-friendly
+    medical information for patients and doctors using expert-validated datasets.</p>
+        <p><strong>Tech:</strong> React, Node.js, GAN , MongoDB</p>
+        <a href="https://cura-ai-topaz.vercel.app/" class="btn">View Demo</a>
+        <a href="https://github.com/rakeshthulla/CURA---AI" class="btn">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>BTech (CSE - AI & ML)</strong> —  KESHAV MEMORIAL INSTITUTE OF TECHNOLOGY (2022–2026)</li>
+      <li><strong>Intermediate (MPC)</strong> — Sarath Junior College (2020–2022)</li>
+    </ul>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience">
+    <h2>Experience / Internships</h2>
+    <ul>
+      <li>no experience yet</li>
+      
+    </ul>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      
+      <li>Top 5 finalist - AI Innovation Challenge 2025</li>
+    </ul>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contact-form" action="" method="POST" novalidate>
+      <label for="name" class="sr-only">Your Name</label>
+      <input id="name" name="name" type="text" placeholder="Your Name" required />
+
+      <label for="email" class="sr-only">Your Email</label>
+      <input id="email" name="email" type="email" placeholder="Your Email" required />
+
+      <label for="message" class="sr-only">Your Message</label>
+      <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+      <button id="submit-btn" type="submit" class="btn">Send Message</button>
+
+      <div id="form-status" role="status" aria-live="polite"></div>
+    </form>
+
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/rakesh-thulla-722107315/">LinkedIn</a> |
+      <a href="https://github.com/rakeshthulla">GitHub</a> |
+      <a href="mailto:rakeshthulla2005@example.com">Email</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Thulla Rakesh. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
